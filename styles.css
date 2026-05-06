@@ -1,0 +1,201 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  height: 2000px; 
+  font-family: Arial;
+}
+.heading {
+  position: relative;
+  margin: 20px;
+  
+}
+
+.heading::before {
+  content: "";           
+  display: inline-block;
+  bottom: 10px;  
+  width: 85%;
+  height: 4px;
+  background: red;
+  margin-right: 10px;
+}
+
+.header {
+  position: sticky;
+  top: 0;
+  background: rgb(108, 23, 157);
+  color: white;
+  padding: 10px;
+  text-align: center;
+  z-index: 1000;
+}
+
+.search-box{
+    position:relative;
+    width: 400px;
+    margin: 20px auto;
+    
+}
+
+.search-box input{
+    width: 100%;
+    padding: 10px 35px 10px 15px;
+    font-size: 16px;    
+    border-radius: 20px;    
+}
+
+.icon {
+  position: absolute;
+  right: 10px;
+  top: 20%; 
+}
+
+.container {
+  display: flex;
+  gap: 20px;
+  margin: 20px;
+}
+
+.box {
+  width: 120px;
+  height: 80px;
+  color: white;
+  display: flex;    
+  align-items: center;
+  justify-content: center;
+}
+
+.static {
+  background: gray;
+  position: static;
+}
+
+.relative {
+  background: blue;
+  position: relative;
+  top: 20px;
+  left: 20px;
+}
+
+.parent {
+  background: green;
+  position: relative;
+  left: 10px;
+}
+
+
+.absolute {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: red;
+  width: 80px;
+  height: 40px;
+}
+
+.sticky {
+  position: sticky;
+  top: 40px;
+  background: orange;   
+  
+}
+
+
+.fixed {
+  position: fixed;
+  bottom: 20px;
+  left: 20px;
+  background: black;
+}
+
+.fixed-btn{
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    padding: 15px;
+    background: purple;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+
+}
+
+p{
+    position: relative;
+    left: 50%;
+    
+}
+
+.tooltip {
+  position: relative;  
+  cursor: pointer;
+}
+
+.tooltip::after {
+  content: "This is a word";
+  position: absolute;
+  bottom: 125%;  
+  left: 50%;
+  transform: translateX(-50%);
+  background: black;
+  color: white;
+  padding: 5px 8px;
+  border-radius: 5px;
+  font-size: 12px;
+  white-space: nowrap;
+  opacity: 0;           
+  pointer-events: none; 
+  transition: 0.3s;
+}
+
+
+.tooltip:hover::after {
+  opacity: 1;
+}
+
+
+.custom-list {  
+  list-style: none;
+  padding-left: 50%;
+  
+    
+}
+
+
+.custom-list li::before {
+  content: "✔";
+  color: green;
+  margin-right: 10px;
+}
+
+/* Parent */
+.image-box {
+  position: relative;   /* IMPORTANT */
+  width: 800px;
+  margin: 20px auto;
+}
+
+
+.image-box img {
+  width: 100%;
+  display: block;
+}
+
+.image-box::after {
+  content: "";
+  position: absolute;
+  inset: 0; 
+   background: linear-gradient(
+    to top,
+    rgba(16, 192, 25, 0.6),
+    rgba(22, 118, 159, 0)
+  );
+}
+/* .spacer {
+  height: 800px;
+} */
